@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inspiro Pro UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">BASTI KI PATHSHALA</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Be a volunteer</a></li>
+        <li><a href="#">About us</a></li>
+       
+        <li><a href="#" class="donate">Donate</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>In every slum, there’s a scholar <span>waiting to be discovered.</span></h1>
+      <p>We don’t just teach; we create hope, confidence, and change.</p>
+      <a href="#" class="btn">VIEW OUR CAUSES</a>
+    </div>
+    <div class="arrows">
+      <span class="arrow left" onclick="prevSlide()">❮</span>
+      <span class="arrow right" onclick="nextSlide()">❯</span>
+    </div>
+  </section>
+   <section class="volunteer-form-section">
+    <div class="form-container">
+      <div class="form-box">
+        <h1><span class="form-logo">📎</span> BASTI KI PATHSHALA</h1>
+        <h2>Volunteer Recruitment</h2>
+        
+        <form>
+          <div class="row">
+            <div class="input-group">
+              <label>First Name</label>
+              <input type="text" placeholder="First Name" />
+            </div>
+            <div class="input-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Last Name" />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Email Address" />
+          </div>
+
+          <div class="input-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Phone Number" />
+          </div>
+
+          <div class="input-group">
+            <label>Which programs are you interested in volunteering for?</label>
+            <div class="checkbox-group">
+              <label><input type="checkbox" /> Fundraiser</label>
+              <label><input type="checkbox" /> Teacher</label>
+              <label><input type="checkbox" /> Management</label>
+              <label><input type="checkbox" /> HR</label>
+              
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>How many hours per a week would you be able to dedicate to your chosen program?</label>
+            <div class="radio-group">
+              <label><input type="radio" name="hours" /> &lt; 3 hours</label>
+              <label><input type="radio" name="hours" /> 3–6 hours</label>
+              <label><input type="radio" name="hours" /> 6–9 hours</label>
+              <label><input type="radio" name="hours" /> 9 or more</label>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>What days of the week are you available?</label>
+            <input type="text" placeholder="e.g., Monday, Wednesday, Friday" />
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="about-section" id="about">
+  <div class="about-container">
+    
+    <!-- Image Section -->
+    <div class="about-image">
+      <img src="bg2.jpg" alt="Basti Ki Paathshala">
+    </div>
+
+    <!-- Text Content Section -->
+    <div class="about-content">
+      <h2>About <span>Basti Ki Paathshala</span></h2>
+      <p>
+        <strong>Basti Ki Paathshala</strong> is a grassroots initiative by <strong>The Foundation NGO</strong>, dedicated to providing quality education to underprivileged children living in bastis (slum areas). This project was born from the belief that education is a fundamental right and a powerful tool for social upliftment.
+      </p>
+      <p>
+        With the help of volunteers, we conduct daily teaching sessions in open community spaces and temporary setups. Our focus is on making learning fun, interactive, and accessible—covering basic literacy, numeracy, and creative arts.
+      </p>
+      <p>
+        <strong>Mission:</strong> To bridge the education gap by nurturing curiosity and confidence among children who need it the most.<br>
+        <strong>Location:</strong> Various underserved localities across Delhi-NCR.<br>
+        <strong>Started:</strong> 2020
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>

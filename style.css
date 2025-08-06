@@ -1,0 +1,217 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body, html {
+  font-family: 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  color: #fff;
+  z-index: 2;
+}
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+.donate {
+  background-color: white;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  background-image: url('bg1.jpg'); /* Add your background image */
+  background-size: cover;
+  background-position: center;
+  transition: background-image 0.5s ease-in-out;
+}
+.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+.content {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  color: #fff;
+  max-width: 500px;
+  z-index: 2;
+}
+.content h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+.content h1 span {
+  font-weight: bold;
+}
+.content p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.btn {
+  padding: 10px 20px;
+  background-color: #fff;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+}
+.arrows {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  z-index: 2;
+}
+.arrow {
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px;
+  transition: 0.3s;
+}
+.arrow:hover {
+  color: #ccc;
+}
+
+/* Volunteer Form Section */
+.volunteer-form-section {
+  background: url('form-bg.png') no-repeat center center fixed;
+  background-size: cover;
+  padding: 60px 20px;
+}
+.form-container {
+  background-color: rgba(111, 232, 190, 0.95);
+  max-width: 700px;
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+.form-box h1 {
+  color: #28a745;
+  font-size: 24px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+.form-logo {
+  font-size: 24px;
+  margin-right: 8px;
+}
+.form-box h2 {
+  background-color: #fdfff0;
+  padding: 10px;
+  text-align: center;
+  font-size: 20px;
+  border-radius: 4px;
+  margin-bottom: 25px;
+  color: #2c7a5f;
+}
+.input-group {
+  margin-bottom: 20px;
+}
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+.input-group input[type="text"],
+.input-group input[type="email"],
+.input-group input[type="tel"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #faf7f7;
+  border-radius: 4px;
+}
+.row {
+  display: flex;
+  gap: 20px;
+}
+.row .input-group {
+  flex: 1;
+}
+.checkbox-group,
+.radio-group {
+  display: flex
+}
+
+.about-section {
+  background-color: #f5faff;
+  padding: 60px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.about-content h2 span {
+  color: #ffc107;
+}
+
+.about-content p {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
